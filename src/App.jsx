@@ -1,0 +1,133 @@
+
+import './App.css'
+
+function App() {
+  return (
+    <main>
+      <header className="topo">
+        <a className="marca" href="#">
+          <span className="marca-icone">📚</span>
+          Minha Estante
+        </a>
+
+        <nav>
+          <a href="#recursos">Recursos</a>
+          <a href="#sobre">Sobre</a>
+          <a
+            className="botao-nav"
+            href="https://minha-estante-orcin.vercel.app/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Abrir aplicativo
+          </a>
+        </nav>
+      </header>
+
+      <section className="inicio">
+        <div className="inicio-texto">
+          <span className="etiqueta">SUA VIDA ACADÊMICA MAIS ORGANIZADA</span>
+
+          <h1>
+            Sua biblioteca.
+            <br />
+            Seus estudos.
+            <br />
+            <span>Sua evolução.</span>
+          </h1>
+
+          <p>
+            Organize seus livros, materiais da faculdade e tarefas
+            em um só lugar. Estude com mais praticidade usando a
+            Minha Estante.
+          </p>
+
+          <div className="acoes">
+            <a
+              className="botao-principal"
+              href="https://minha-estante-orcin.vercel.app/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Acessar Minha Estante →
+            </a>
+            <a className="botao-secundario" href="#recursos">
+              Conhecer recursos
+            </a>
+          </div>
+        </div>
+
+        <div className="livros">
+          <div className="livro livro-1">📖</div>
+          <div className="livro livro-2">📚</div>
+          <div className="livro livro-3">✏️</div>
+          <div className="cartao-livros">
+            <span>✦</span>
+            <strong>Seu espaço de estudos</strong>
+            <small>Organização que acompanha você.</small>
+          </div>
+        </div>
+      </section>
+
+      <section className="recursos" id="recursos">
+        <div className="secao-titulo">
+          <span className="etiqueta">TUDO EM UM SÓ LUGAR</span>
+          <h2>Mais organização para sua jornada.</h2>
+          <p>Ferramentas para acompanhar sua vida acadêmica.</p>
+        </div>
+
+        <div className="grade-recursos">
+          <article className="recurso">
+            <span>📚</span>
+            <h3>Sua biblioteca digital</h3>
+            <p>Reúna livros e materiais das suas disciplinas.</p>
+          </article>
+
+          <article className="recurso">
+            <span>📖</span>
+            <h3>Leitura integrada</h3>
+            <p>Acesse seus arquivos PDF e EPUB no aplicativo.</p>
+          </article>
+
+          <article className="recurso">
+            <span>📅</span>
+            <h3>Agenda de estudos</h3>
+            <p>Organize provas, trabalhos e atividades.</p>
+          </article>
+
+          <article className="recurso">
+            <span>🎯</span>
+            <h3>Acompanhe seu progresso</h3>
+            <p>Visualize suas tarefas e seu avanço nos estudos.</p>
+          </article>
+        </div>
+      </section>
+
+      <section className="sobre" id="sobre">
+        <span className="etiqueta">CONHEÇA A MINHA ESTANTE</span>
+        <h2>Seu conhecimento merece um lugar especial.</h2>
+        <p>
+          A Minha Estante foi criada para ajudar estudantes a
+          organizar sua biblioteca acadêmica e tornar a rotina
+          de estudos mais simples.
+        </p>
+        <a
+          className="botao-principal"
+          href="https://minha-estante-orcin.vercel.app/"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Começar a organizar →
+        </a>
+      </section>
+
+      <footer>
+        <strong>📚 Minha Estante</strong>
+        <p>Seu espaço de leitura, organização e aprendizado.</p>
+        <small>© 2026 Minha Estante. Todos os direitos reservados.</small>
+      </footer>
+    </main>
+  )
+}
+
+export default App
