@@ -2,6 +2,8 @@
 import './App.css'
 
 function App() {
+  const linkApp = "https://minha-estante-orcin.vercel.app/"
+
   return (
     <main>
       <header className="topo">
@@ -15,11 +17,11 @@ function App() {
           <a href="#sobre">Sobre</a>
           <a
             className="botao-nav"
-            href="https://minha-estante-orcin.vercel.app/"
+            href={linkApp}
             target="_blank"
             rel="noreferrer"
           >
-            Abrir aplicativo
+            Instalar aplicativo
           </a>
         </nav>
       </header>
@@ -45,16 +47,24 @@ function App() {
           <div className="acoes">
             <a
               className="botao-principal"
-              href="https://minha-estante-orcin.vercel.app/"
+              href={linkApp}
               target="_blank"
               rel="noreferrer"
             >
-              Acessar Minha Estante →
+              📲 Instalar Minha Estante
             </a>
+
             <a className="botao-secundario" href="#recursos">
               Conhecer recursos
             </a>
           </div>
+
+          <p>
+            <small>
+              Para instalar: abra o aplicativo no Chrome e escolha
+              "Instalar aplicativo" no menu.
+            </small>
+          </p>
         </div>
 
         <div className="livros">
@@ -113,7 +123,7 @@ function App() {
         </p>
         <a
           className="botao-principal"
-          href="https://minha-estante-orcin.vercel.app/"
+          href={linkApp}
           target="_blank"
           rel="noreferrer"
         >
