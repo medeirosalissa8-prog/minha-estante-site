@@ -135,6 +135,62 @@ function App() {
         <strong>📚 Minha Estante</strong>
         <p>Seu espaço de leitura, organização e aprendizado.</p>
         <small>© 2026 Minha Estante. Todos os direitos reservados.</small>
+
+      <section className="instalacao" id="instalar">
+        <span className="etiqueta">COMECE AGORA</span>
+        <h2>Como instalar a Minha Estante?</h2>
+        <p>Escolha seu dispositivo e siga as instruções.</p>
+
+        <div className="grade-recursos">
+          <article className="recurso">
+            <span>📱</span>
+            <h3>Android</h3>
+            <p>
+              1. Abra o Google Chrome no celular.
+              <br /><br />
+              2. Acesse o aplicativo Minha Estante.
+              <br /><br />
+              3. Toque nos três pontinhos do Chrome.
+              <br /><br />
+              4. Escolha "Instalar aplicativo".
+              <br /><br />
+              5. Confirme a instalação.
+            </p>
+            <a
+              className="botao-principal"
+              href="https://minha-estante-orcin.vercel.app/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Abrir aplicativo →
+            </a>
+          </article>
+
+          <article className="recurso">
+            <span>💻</span>
+            <h3>Computador</h3>
+            <p>
+              1. Abra o Google Chrome ou Microsoft Edge.
+              <br /><br />
+              2. Acesse o aplicativo Minha Estante.
+              <br /><br />
+              3. Procure o ícone de instalação na barra de endereço.
+              <br /><br />
+              4. Clique em "Instalar".
+              <br /><br />
+              5. Aguarde a instalação.
+            </p>
+            <a
+              className="botao-principal"
+              href="https://minha-estante-orcin.vercel.app/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Abrir aplicativo →
+            </a>
+          </article>
+        </div>
+      </section>
       </footer>
     </main>
   )
